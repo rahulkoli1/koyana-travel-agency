@@ -13,5 +13,5 @@ body { font-family: 'Inter', sans-serif; margin: 0; color: var(--dark); }
 .btn { background: var(--primary); color: white; border: none; padding: 0.8rem 1.5rem; border-radius: 5px; cursor: pointer; }
 .nav {
   display: flex;
-  gap: 25px;   // 👈 space between links
+  gap: 25px;   /* 👈 space between links */
 }
