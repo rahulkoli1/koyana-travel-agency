@@ -1,21 +1,66 @@
 :root { --primary: #007bff; --dark: #1a1a1a; }
-body { font-family: 'Inter', sans-serif; margin: 0; color: var(--dark); }
 
-.navbar { display: flex; justify-content: space-between; padding: 1rem 5%; background: white; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
-.hero { height: 60vh; background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1469474968028-56623f02e42e') center/cover; color: white; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; }
+body { 
+  font-family: 'Inter', sans-serif; 
+  margin: 0; 
+  color: var(--dark); 
+}
+
+.navbar { 
+  display: flex; 
+  justify-content: space-between; 
+  padding: 1rem 5%; 
+  background: white; 
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1); 
+}
+
+.hero { 
+  height: 60vh; 
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+  url('https://images.unsplash.com/photo-1469474968028-56623f02e42e') center/cover; 
+  color: white; 
+  display: flex; 
+  flex-direction: column; 
+  justify-content: center; 
+  align-items: center; 
+  text-align: center; 
+}
 
 .tour-container { padding: 4rem 5%; }
-.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
-.card { border-radius: 12px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.1); transition: 0.3s; }
+
+.grid { 
+  display: grid; 
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+  gap: 2rem; 
+}
+
+.card { 
+  border-radius: 12px; 
+  overflow: hidden; 
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1); 
+  transition: 0.3s; 
+}
+
 .card:hover { transform: translateY(-5px); }
-.card img { width: 100%; height: 200px; object-fit: cover; }
+
+.card img { 
+  width: 100%; 
+  height: 200px; 
+  object-fit: cover; 
+}
+
 .details { padding: 1.5rem; }
-.btn { background: var(--primary); color: white; border: none; padding: 0.8rem 1.5rem; border-radius: 5px; cursor: pointer; }
+
+.btn { 
+  background: var(--primary); 
+  color: white; 
+  border: none; 
+  padding: 0.8rem 1.5rem; 
+  border-radius: 5px; 
+  cursor: pointer; 
+}
+
 .nav {
   display: flex;
-  gap: 25px;   /* 👈 space between links */
-<<<<<<< HEAD
+  gap: 25px;
 }
-=======
-}
->>>>>>> 8ba73a33fc02c61875e570641255cac3ad54c8bf
